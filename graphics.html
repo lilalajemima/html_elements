@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Graphics</title>
+</head>
+
+<body>
+    <h1>Graphics</h1>
+
+    <h2>Image</h2>
+    <img src="sunset.jpeg" alt="Image of a sunset" />
+    <h2>Circle</h2>
+    <svg viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="10" fill="red" />
+    </svg>
+    <h2>Canva Rectangle</h2>
+    <canvas id="Canvas" width="300" height="150"></canvas>
+
+    <script>
+        const canvas = document.getElementById("Canvas");
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = "pink";
+        ctx.fillRect(10, 10, 150, 50);
+    </script>
+
+</body>
